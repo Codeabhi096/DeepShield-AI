@@ -1,6 +1,11 @@
 """
 DeepShield AI — FastAPI Entry Point
 """
+"""
+Purpose: Create the FastAPI application and define only application-level routes.
+Depends on: FastAPI.
+Used by: Uvicorn, pytest, and API clients.
+"""
 
 from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
