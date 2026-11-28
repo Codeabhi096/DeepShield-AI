@@ -2,6 +2,11 @@
 DeepShield AI — App Configuration
 All settings loaded from .env file
 """
+"""
+Purpose: Load typed application settings from environment variables and backend/.env.
+Depends on: pydantic-settings.
+Used by: app/main.py and future backend modules.
+"""
 
 from pydantic_settings import BaseSettings
 from typing import List
